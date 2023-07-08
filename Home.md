@@ -1,0 +1,7 @@
+Welcome to the AI wiki!
+
+Hear the term artificial intelligence (AI) and you might think of [self-driving cars](https://www.zdnet.com/article/elon-musk-says-that-the-self-driving-tesla-could-be-ready-by-the-end-of-the-year/), [robots](https://www.zdnet.com/article/boston-dynamics-just-dropped-a-new-video-look-what-its-humanoid-robot-can-do-now/), [ChatGPT](https://www.zdnet.com/article/what-is-chatgpt-and-why-does-it-matter-heres-everything-you-need-to-know/) or [other AI chatbots](https://www.zdnet.com/article/best-ai-chatbot/), and [artificially created images](https://www.zdnet.com/article/best-ai-art-generator/). But it's also important to look behind the outputs of AI and understand how the technology works and its impacts for this and future generations.
+
+AI is a concept that has been around, formally, [since the 1950s](https://hai.stanford.edu/sites/default/files/2020-09/AI-Definitions-HAI.pdf), when it was defined as a machine's ability to perform a task that would've previously required human intelligence. This is quite a broad definition and one that has been modified over decades of research and technological advancements.
+
+When you consider assigning intelligence to a machine, such as a computer, it makes sense to start by defining the term 'intelligence' -- especially when you want to determine if an artificial system is truly deserving of it.
